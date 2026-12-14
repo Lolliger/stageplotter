@@ -317,3 +317,10 @@ der Input- bzw. Outputliste, im PDF als eigene Spalte und im `patch`-Abschnitt d
 Der Export bleibt Version 1: Ports werden weiterhin nicht am Kanal gespeichert (D29), der in der
 AK-App entworfene „Export Version 2“ mit fester Port-Zuordnung ist damit überflüssig. Leere Werte
 werden nicht gespeichert.
+
+## D38 – Kleinkondensatoren
+Vorlagen „Kleinkondensator“ (ein Kanal) und „Kleinkondensator-Paar (stereo)“ (KM L/KM R) für
+Chor, Streicher, Klavier, Akustik oder Atmo. Typ „Sonstiges“, weil sie keinem Instrument fest
+gehören; sie erscheinen dort im Hinzufügen-Menü und in der Inputliste am Ende. Standardmikro
+KM 184 mit Notiz „48V“ (Phantomspeisung), beides im Kanal änderbar. Die Mikro-Vorschläge kennen
+zusätzlich e614, SM81, C451 B und NT5.

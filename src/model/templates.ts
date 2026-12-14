@@ -103,6 +103,24 @@ export const INSTRUMENT_TEMPLATES: InstrumentTemplate[] = [
       { name: 'Perc R', pickup: 'KM 184' },
     ],
   },
+  // Kleinmembran-Kondensatoren für Chor, Streicher, Klavier, Akustik, Atmo (brauchen Phantomspeisung)
+  {
+    id: 'small-condenser',
+    type: 'other',
+    label: 'Kleinkondensator',
+    name: 'Kleinkondensator',
+    channels: [{ name: 'KM', pickup: 'KM 184', note: '48V' }],
+  },
+  {
+    id: 'small-condenser-pair',
+    type: 'other',
+    label: 'Kleinkondensator-Paar (stereo)',
+    name: 'KM-Paar',
+    channels: [
+      { name: 'KM L', pickup: 'KM 184', note: '48V' },
+      { name: 'KM R', pickup: 'KM 184', note: '48V' },
+    ],
+  },
 ]
 
 /** Backline-Verstärker (Instrumenten-Amps) auf der Bühne – nicht die PA-Endstufen (model/devices.ts).
@@ -190,6 +208,10 @@ export const PICKUP_SUGGESTIONS = [
   'e935',
   'MD 421',
   'KM 184',
+  'e614',
+  'SM81',
+  'C451 B',
+  'NT5',
   'C414',
   'RE20',
   'KSM9',

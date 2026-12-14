@@ -245,3 +245,14 @@ describe('lights', () => {
     expect(p.fixtures.map((f) => f.address)).toEqual([1, 4])
   })
 })
+
+test('small condenser templates come single and as a stereo pair with phantom power noted', () => {
+  const single = createGroupFromTemplate(getTemplate('small-condenser')!, { x: 2, y: 2 })
+  const pair = createGroupFromTemplate(getTemplate('small-condenser-pair')!, { x: 3, y: 2 })
+  expect(single.channels.map((c) => [c.name, c.pickup, c.note])).toEqual([['KM', 'KM 184', '48V']])
+  expect(pair.channels.map((c) => [c.name, c.pickup, c.note])).toEqual([
+    ['KM L', 'KM 184', '48V'],
+    ['KM R', 'KM 184', '48V'],
+  ])
+  expect(pair.type).toBe('other')
+})
